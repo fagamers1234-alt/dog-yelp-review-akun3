@@ -6,6 +6,8 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Entry: one star, one household complaint (apologising to chairs, stepping
+// on the tail), one dog-logic punchline (the human is trained to open doors).
 const ENTRY =
   "One star: he apologises to every chair he bumps into, then steps on my tail without a word. I would leave, but he is the only human I have trained to open doors.";
 
